@@ -1,2 +1,3 @@
-im gonna. remake this soon ok? i need moar Friends so that's motivation Butttterrmmm school and exams and cleaning are Killing me ow ow owwww Owchhh anyway.s. Wip soon
-<img width="499" height="500" alt="Untitled277_20260704195807" src="https://github.com/user-attachments/assets/27640963-cee1-4221-bb30-3eb246b77de8" />
+<img width="99" height="56" alt="tumblr_38441dd588e4ced837c56e592b179792_e209ef04_100" src="https://github.com/user-attachments/assets/2ae96f6f-41df-4aa4-95d2-ffe1363e3d8c" /> 
+
+wip nyan ^3^
